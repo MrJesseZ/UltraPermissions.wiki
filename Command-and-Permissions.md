@@ -2,5 +2,25 @@
 
 | Command | Allias | Permission | Description |
 | --- | --- | --- | --- |
-| `git status` | List all *new or modified* files |
-| `git diff` | Show file differences that **haven't been** staged |
+| `.help` | ? | ultrapermissions.cmd.help |  |
+| `/uperms` | none | You need the SuperAdmin KEY to give yourself the acces to this command. | This commands opends the GUI to control the Players and Groups Permissions. |
+| `` | none |  |  |
+| `` | none |  |  |
+| `` | none |  |  |
+| `` | none |  |  |
+| `` | none |  |  |
+| `` | none |  |  |
+| `` | none |  |  |
+| `` | none |  |  |
+| `` | none |  |  |
+| `` | none |  |  |
+| `` | none |  |  |
+| `` |  |  |  |
+| `` |  |  |  |
+| `` |  |  |  |
+| `` |  |  |  |
+| `` |  |  |  |
+| `` |  |  |  |
+| `` |  |  |  |
+| `` |  |  |  |
+| `` |  |  |  |
