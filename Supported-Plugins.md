@@ -2,10 +2,12 @@
 
 We need to add all Permission Files manuall to the Plugin DataBase of UltraPermission.
 ---
-What if you plugin is not on the list?
+What if your plugin is not on the list?
 
 You can do a request on our **[Discord page](https://discord.gg/YKYBwFq)**
 or you can make manuall the file and send it to us.
+
+To help you doing it by your self you can use our Ultra Permissions (Permission Utility)!
 
 Supported plugins
 ---
