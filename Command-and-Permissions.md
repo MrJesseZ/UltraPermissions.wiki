@@ -17,12 +17,6 @@
 | `/upc removesuperadmin {Player}` | none | You need the SuperAdmin KEY to give yourself the acces to this command. | Your only able to use this command in your console! |
 | `/upc removesuperadmins` | none | You need the SuperAdmin KEY to give yourself the acces to this command. | Your only able to use this command in your console! |
 | `/upc key` | none | You need the SuperAdmin KEY to give yourself the acces to this command. | Your only able to use this command in your console! |
-| `` |  |  |  |
-| `` |  |  |  |
-| `` |  |  |  |
-| `` |  |  |  |
-| `` |  |  |  |
-| `` |  |  |  |
-| `` |  |  |  |
-| `` |  |  |  |
-| `` |  |  |  |
+| `/commands` | none | ultrapermissions.commands.command | Shows you all the commands you can do ingame. |
+| `/import` | none | You need the SuperAdmin KEY to give yourself the acces to this command. |  |
+| `/changeprefix` | none | You need the SuperAdmin KEY to give yourself the acces to this command. | Change manuall the Prefix of a player or reset it |
