@@ -3,10 +3,5 @@
 * `Command`    `Allias`    `Permission`    `Discripsion`
 * `.help`    `?`    `ultrapermissions.cmd.help`    ``
 * `.rlconfig`    `reloadconfig                                         configreload`    `configuration.reload`    ``
-* ``    ``    ``    ``
-* ``    ``    ``    ``
-* ``    ``    ``    ``
-* ``    ``    ``    ``
-* ``    ``    ``    ``
-* ``    ``    ``    ``
-* ``    ``    ``    ``
+
+++test++
