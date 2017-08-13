@@ -5,10 +5,10 @@ We need to add all Permission Files manuall to the Plugin DataBase of UltraPermi
 What if you plugin is not on the list?
 
 You can do a request on our **[Discord page](https://discord.gg/YKYBwFq)**
-
 or you can make manuall the file and send it to us.
----
+
 Supported plugins
+---
 ***
 > * AAC
 > * ActionHealth
