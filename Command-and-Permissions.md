@@ -4,17 +4,19 @@
 | --- | --- | --- | --- |
 | `.help` | ? | ultrapermissions.cmd.help |  |
 | `/uperms` | none | You need the SuperAdmin KEY to give yourself the acces to this command. | This commands opends the GUI to control the Players and Groups Permissions. |
-| `` | none |  |  |
-| `` | none |  |  |
-| `` | none |  |  |
-| `` | none |  |  |
-| `` | none |  |  |
-| `` | none |  |  |
-| `` | none |  |  |
-| `` | none |  |  |
-| `` | none |  |  |
-| `` | none |  |  |
-| `` | none |  |  |
+| `/upc` | none | You need the SuperAdmin KEY to give yourself the acces to this command. | Show all upc commands. |
+| `/upc updategroup {Player} {Group}` | none | You need the SuperAdmin KEY to give yourself the acces to this command. |  |
+| `/upc updateprefix {Player} {Group}` | none | You need the SuperAdmin KEY to give yourself the acces to this command. |  |
+| `/upc resetprefix {Player}` | none | You need the SuperAdmin KEY to give yourself the acces to this command. |  |
+| `/upc addpermission {Player} {Permission} {Local/Global}` | none | You need the SuperAdmin KEY to give yourself the acces to this command. |  |
+| `/upc removepermission {Player} {Permission} {Local/Global}` | none | You need the SuperAdmin KEY to give yourself the acces to this command. |  |
+| `/upc removepermission {Player} {Permission} {Local/Global}` | none | You need the SuperAdmin KEY to give yourself the acces to this command. |  |
+| `/upc addsubgroup {Player} {Subgroup}` | none | You need the SuperAdmin KEY to give yourself the acces to this command. |  |
+| `/upc removesubgroup {Player} {Subgroup}` | none | You need the SuperAdmin KEY to give yourself the acces to this command. |  |
+| `/upc listsuperadmins` | none | You need the SuperAdmin KEY to give yourself the acces to this command. | Your only able to use this command in your console! |
+| `/upc removesuperadmin {Player}` | none | You need the SuperAdmin KEY to give yourself the acces to this command. | Your only able to use this command in your console! |
+| `/upc removesuperadmins` | none | You need the SuperAdmin KEY to give yourself the acces to this command. | Your only able to use this command in your console! |
+| `/upc key` | none | You need the SuperAdmin KEY to give yourself the acces to this command. | Your only able to use this command in your console! |
 | `` |  |  |  |
 | `` |  |  |  |
 | `` |  |  |  |
