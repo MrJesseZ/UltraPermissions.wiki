@@ -7,7 +7,7 @@ What if your plugin is not on the list?
 You can do a request on our **[Discord page](https://discord.gg/YKYBwFq)**
 or you can make manuall the file and send it to us.
 
-To help you doing it by your self you can use our [Ultra Permissions (Permission Utility)](https://github.com/MrJesseZ/UltraPermissions/wiki/Ultra-Permissions-(Permission-Utility))!
+To help you doing it by your self go to **[Manuall Support](https://github.com/MrJesseZ/UltraPermissions/wiki/Ultra-Permissions-(Permission-Utility))!**
 
 Supported plugins
 ---
