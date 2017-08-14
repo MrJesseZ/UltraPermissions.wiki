@@ -9,9 +9,8 @@ or you can make manuall the file and send it to us.
 
 To help you doing it by your self go to **[Manuall Support](https://github.com/MrJesseZ/UltraPermissions/wiki/Manuall-Support)!**
 
-Supported plugins
----
-***
+## Supported plugins
+
 > * AAC
 > * ActionHealth
 > * AdvancedAchievements
