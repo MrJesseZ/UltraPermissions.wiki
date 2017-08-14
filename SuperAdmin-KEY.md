@@ -20,4 +20,4 @@ When you start your server you will find this message:
 
 > [Server] INFO [SuperAdmin Manager] 6fe6afb0-c747-425e-8b6c-7a111170ec0e
 
-`**_The Key will Random Generate so DON'T copy this KEY, it will not work on your server!!_**`
+**_The Key will Random Generate so DON'T copy this KEY, it will not work on your server!!_**
