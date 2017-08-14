@@ -3,7 +3,7 @@
 # Security System
 In the plugin, we have created a Super **Security System** to prevent others from managing the permissions.
 
-We call it SuperAdmin. When you add the KEY to your minecraft account your able to manage the permissions.
+We call it **SuperAdmin**. When you add the KEY to your minecraft account you become a **SuperAdmin**. When your a **SuperAdmin** your able to manage the permissions.
 
 ***
 
