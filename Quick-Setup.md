@@ -31,6 +31,6 @@
 3. Start your Servers.
 4. Edit your **Config.yml's** and in BungeeCord the **Ultra.yml**. _(Ultra.yml can be found on the first page of your server files.)_
 5. Add your **MySQL Credentials** to these Configs.
-5. Restart your Servers. **(not RELOAD)**
+5. Restart your Servers. _(not RELOAD)_
 6. Join your server and copy the **[SuperAdmin KEY](https://github.com/MrJesseZ/UltraPermissions/wiki/SuperAdmin-KEY)** in the Chat.
 7. Open the GUI with **/uperms**
