@@ -5,11 +5,8 @@ In the plugin, we have created a Super **Security System** to prevent others fro
 
 We call it **SuperAdmin**. When you add the KEY to your minecraft account you become a **SuperAdmin**. When your a **SuperAdmin** your able to manage the permissions.
 
-***
 
 # How to get the KEY?
-
-***
 
 The Plugin is generating on every restart a Unique Code. When restarted the server an old KEY is not working anymore.
 
@@ -22,11 +19,8 @@ When you start your server you will find this message:
 
 **_The Key will Random Generate so DON'T copy this KEY, it will not work on your server!!_**
 
-***
 
 # What to do when you find the KEY?
-
-***
 
 When you find the KEY as shown above you need to copy the key. 
 
