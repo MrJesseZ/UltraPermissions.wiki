@@ -24,7 +24,7 @@ When you start your server you will find this message:
 
 ***
 
-# What to do When you find the KEY?
+# What to do when you find the KEY?
 
 ***
 
