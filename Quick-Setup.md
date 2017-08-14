@@ -5,6 +5,8 @@
 
 ### Single server
 
+***
+
 1. Stop your Server.
 2. Drag **UltraPermissions.jar** on your server.
 3. Start your Server.
@@ -14,6 +16,8 @@
 7. Open the GUI with **/uperms**
 
 ### Multiple servers
+
+***
 
 1. Stop your Servers.
 2. Drag **UltraPermissions.jar** on your servers.
@@ -25,6 +29,8 @@
 7. Open the GUI with **/uperms**
 
 # BungeeCord Setup
+
+***
 
 1. Stop your Servers.
 2. Drag **UltraPermissions.jar** on your servers and BungeeCord.
