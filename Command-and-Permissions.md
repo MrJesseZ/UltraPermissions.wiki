@@ -2,7 +2,9 @@
 
 # SuperAdmin KEY
 
+UltraPermission as a **Security system** that only when you give yourself the SuperAdmin KEY your able to open the GUI and use the Commands. See more at [SuperAdmin KEY](https://github.com/MrJesseZ/UltraPermissions/wiki/SuperAdmin-KEY).
 
+## Commands and Permissions
 | Command | Allias | Permission | Description |
 | --- | --- | --- | --- |
 | `.help` | ? | ultrapermissions.cmd.help |  |
