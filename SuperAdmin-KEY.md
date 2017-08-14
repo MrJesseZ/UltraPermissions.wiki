@@ -13,4 +13,7 @@ We call it **SuperAdmin**. When you add the KEY to your minecraft account you be
 
 The Plugin is generating on every restart a Unique Code. When restarted the server an old KEY is not working anymore.
 
-When you start your server you will find this message: > 
+When you start your server you will find this message:
+> [Server] INFO [SuperAdmin Manager] Loading...
+> [SuperAdmin Manager] To give yourself rights to edit things, type this in the chat:
+> [SuperAdmin Manager] 6fe6afb0-c747-425e-8b6c-7a111170ec0e
