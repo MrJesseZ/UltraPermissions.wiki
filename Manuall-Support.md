@@ -50,3 +50,15 @@ You can send the file on 3 ways to us.
 We have made a file for you to Download with an so good as possible explanation how to do it.
 
 [Download](http://www.mediafire.com/file/z1a1e85bck7yocn/Example.yml)
+
+**What if you made a file?**
+
+You need to send it to us.
+
+**Where do I need to send my file?**
+
+You can send the file on 3 ways to us.
+
+1. Send it on **[Discord](https://discord.gg/YKYBwFq)**.
+2. Skype: itechmaster or Mr_JesseZ.
+3. On the spigot pages: **[UltraPermissions](https://www.spigotmc.org/threads/ultra-permissions-paid.252117/)** or **[UltraPermissions Utility](https://www.spigotmc.org/threads/ultra-permissions-permission-utility.263028/)**.
