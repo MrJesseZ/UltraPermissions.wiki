@@ -15,9 +15,9 @@ The Plugin is generating on every restart a Unique Code. When restarted the serv
 
 When you start your server you will find this message:
 > [Server] INFO [SuperAdmin Manager] Loading...
-
+> 
 > [Server] INFO [SuperAdmin Manager] To give yourself rights to edit things, type this in the chat:
-
+> 
 > [Server] INFO [SuperAdmin Manager] 6fe6afb0-c747-425e-8b6c-7a111170ec0e
 
 **_The Key will Random Generate so DON'T copy this KEY, it will not work on your server!!_**
