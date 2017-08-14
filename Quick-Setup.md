@@ -30,8 +30,6 @@
 
 # BungeeCord Setup
 
-***
-
 1. Stop your Servers.
 2. Drag **UltraPermissions.jar** on your servers and BungeeCord.
 3. Start your Servers.
