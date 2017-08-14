@@ -39,7 +39,7 @@ You need to send it to us.
 You can send the file on 3 ways to us.
 
 1. Send it on **[Discord](https://discord.gg/YKYBwFq)**.
-2. Skype: itechmaster or Mr_JesseZ.
+2. Skype: **itechmaster** or **Mr_JesseZ**.
 3. On the spigot pages: **[UltraPermissions](https://www.spigotmc.org/threads/ultra-permissions-paid.252117/)** or **[UltraPermissions Utility](https://www.spigotmc.org/threads/ultra-permissions-permission-utility.263028/)**.
 
 
@@ -60,5 +60,5 @@ You need to send it to us.
 You can send the file on 3 ways to us.
 
 1. Send it on **[Discord](https://discord.gg/YKYBwFq)**.
-2. Skype: itechmaster or Mr_JesseZ.
+2. Skype: **itechmaster** or **Mr_JesseZ**.
 3. On the spigot pages: **[UltraPermissions](https://www.spigotmc.org/threads/ultra-permissions-paid.252117/)** or **[UltraPermissions Utility](https://www.spigotmc.org/threads/ultra-permissions-permission-utility.263028/)**.
