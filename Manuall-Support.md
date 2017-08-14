@@ -49,7 +49,7 @@ You can send the file on 3 ways to us.
 
 We have made a file for you to Download with an so good as possible explanation how to do it.
 
-[Example](http://www.mediafire.com/file/z1a1e85bck7yocn/Example.yml)
+Download here the file: [Example](http://www.mediafire.com/file/z1a1e85bck7yocn/Example.yml)
 
 **What if you made a file?**
 
