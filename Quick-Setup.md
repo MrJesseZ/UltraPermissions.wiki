@@ -41,4 +41,4 @@
 
 ### Ultra.yml File
 
-![](http://prntscr.com/g8v3y5)
+![](http://nl.tinypic.com/r/2z4bg21/9)
