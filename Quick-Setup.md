@@ -40,5 +40,3 @@
 7. Open the GUI with **/uperms**
 
 ### Ultra.yml File
-
-![](http://i64.tinypic.com/2z4bg21.png)
