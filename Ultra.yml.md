@@ -1,4 +1,4 @@
-## Where can I find the Ultr.yml?
+## Where can I find the Ultra.yml?
 
 Well you need to place `UltraPermission.jar` in the _Plugin_ folder of your **BungeeCord Server** so you expect that it will generate the file in your _Plugin_ folder. 
 
