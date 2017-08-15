@@ -2,4 +2,4 @@
 
 ## Buggs we know off
 
-`NONE`
+`If plugins aren't detacting the permissions you need to set the **injection mode** to _FALSE_`
