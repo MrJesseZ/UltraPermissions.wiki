@@ -1,4 +1,4 @@
-## How to setup?
+## How to setup to your DataBase?
 
 | Config | Example |
 | --- | --- |
@@ -9,3 +9,9 @@
 |   database: YourDataBase |   database: `Testing` | 
 |   username: YourDataBase |   username: `Testing` | 
 |   password: PasWord |   password: `123456ABC` | 
+
+## Multiple Servers?
+
+If you have **Multiple servers** or a **BungeeCord Network** you can do this on every server.
+
+When you did this you can easy set a permission **through all** your server so you only need to set it ones.
