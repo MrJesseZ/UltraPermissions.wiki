@@ -41,4 +41,4 @@
 
 ### Ultra.yml File
 
-![](http://imgur.com/uEJBwBo)
+![](http://i.imgur.com/uEJBwBo.png)
