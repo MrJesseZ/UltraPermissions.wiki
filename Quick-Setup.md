@@ -38,3 +38,7 @@
 5. Restart your Servers. _(not RELOAD)_
 6. Join your server and copy the **[SuperAdmin KEY](https://github.com/MrJesseZ/UltraPermissions/wiki/SuperAdmin-KEY)** in the Chat.
 7. Open the GUI with **/uperms**
+
+### Ultra.yml File
+
+![](http://prntscr.com/g8v3y5)
