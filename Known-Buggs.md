@@ -3,3 +3,4 @@
 ## Buggs we know off
 
 > * If plugins aren't detecting the permissions you need to set the **injection mode** to _FALSE_
+> ![](http://i.imgur.com/IMOCZd4.png)
