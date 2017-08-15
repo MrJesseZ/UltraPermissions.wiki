@@ -1,6 +1,6 @@
 ## Where can I find the Ultr.yml?
 
-Well you need to place `UltraPermission.jar` in the _Plugin_ folder of your **BungeeCord Server** so you expect that it will generate the file right there. 
+Well you need to place `UltraPermission.jar` in the _Plugin_ folder of your **BungeeCord Server** so you expect that it will generate the file in your _Plugin_ folder. 
 
 Well it doen't do that.
 
