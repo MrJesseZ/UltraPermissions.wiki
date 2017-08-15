@@ -35,3 +35,5 @@ And then paste it in your Minecraft Chat.
 `CTRL+V -> '6fe6afb0-c747-425e-8b6c-7a111170ec0e'`
 
 ![](http://i.imgur.com/7q98TRk.png)
+
+After adding it in your minecraft chat simply **PRESS Enter**
