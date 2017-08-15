@@ -4,6 +4,6 @@ Well you need to place `UltraPermission.jar` in the _Plugin_ folder of your **Bu
 
 Well it doen't do that.
 
-You can be find `Ultra.yml` on the first page of your server files.
+You can find `Ultra.yml` on the first page of your server files.
 
 ![](http://i.imgur.com/uEJBwBo.png)
