@@ -8,7 +8,8 @@ UltraPermission as a **Security system** that only when you give yourself the Su
 | Command | Allias | Permission | Description |
 | --- | --- | --- | --- |
 | `.help` | ? | ultrapermissions.cmd.help | Show you all information you need! |
-| `.rlconfig` | .reloadconfig/.configreload | configuration.reload | Reload the Config.yml |
+| `.rlconfig` | .reloadconfig | configuration.reload | Reload the Config.yml |
+|  | .configreload |  |  |
 | `/uperms` | none | SuperAdmin KEY | This commands opends the GUI to control the Players and Groups Permissions. |
 | `/upc` | none | SuperAdmin KEY | Show all upc commands. |
 | `/upc updategroup {Player} {Group}` | none | SuperAdmin KEY | Change the player his Group. |
