@@ -6,7 +6,7 @@
 ![](https://proxy.spigotmc.org/a83a4c90a31d1c6d5f3f38cae94152bbfab2d71b?url=http%3A%2F%2Ftechmods.de%2Fultrapermissions%2Fdefault%2Fintroduction.png)
 ![](https://proxy.spigotmc.org/2e9ac0debfac0bafd8ff80e90db07d170518c724?url=http%3A%2F%2Ftechmods.de%2Fultrapermissions%2Fdefault%2Finstallation.png)
 
-| Video's| 
+| **Video's** | 
 | --- |
 | **Plugin Review by TechXcrafter** |
 | _https://www.youtube.com/watch?v=8DOW2g206eE_ |
