@@ -9,19 +9,19 @@ UltraPermission as a **Security system** that only when you give yourself the Su
 | --- | --- | --- | --- |
 | `.help` | ? | ultrapermissions.cmd.help | Show you all information you need! |
 | `.rlconfig` | .reloadconfig/.configreload | configuration.reload | Reload the Config.yml |
-| `/uperms` | none | You need the SuperAdmin KEY to give yourself the acces to this command. | This commands opends the GUI to control the Players and Groups Permissions. |
-| `/upc` | none | You need the SuperAdmin KEY to give yourself the acces to this command. | Show all upc commands. |
-| `/upc updategroup {Player} {Group}` | none | You need the SuperAdmin KEY to give yourself the acces to this command. | Change the player his Group. |
-| `/upc addpermission {Player} {Permission} {Local/Global}` | none | You need the SuperAdmin KEY to give yourself the acces to this command. | Add a Single Permission to a player. |
-| `/upc removepermission {Player} {Permission} {Local/Global}` | none | You need the SuperAdmin KEY to give yourself the acces to this command. | Remove a Single Permission of a player. |
-| `/upc addsubgroup {Player} {Subgroup}` | none | You need the SuperAdmin KEY to give yourself the acces to this command. | Set a Subgroup to a Player |
-| `/upc removesubgroup {Player} {Subgroup}` | none | You need the SuperAdmin KEY to give yourself the acces to this command. | Remove a Subgroup of a Player |
-| `/upc listsuperadmins` | none | You need the SuperAdmin KEY to give yourself the acces to this command. | Your only able to use this command in your console! |
-| `/upc removesuperadmin {Player}` | none | You need the SuperAdmin KEY to give yourself the acces to this command. | Your only able to use this command in your console! |
-| `/upc removesuperadmins` | none | You need the SuperAdmin KEY to give yourself the acces to this command. | Your only able to use this command in your console! |
-| `/upc key` | none | You need the SuperAdmin KEY to give yourself the acces to this command. | Your only able to use this command in your console! |
+| `/uperms` | none | SuperAdmin KEY | This commands opends the GUI to control the Players and Groups Permissions. |
+| `/upc` | none | SuperAdmin KEY | Show all upc commands. |
+| `/upc updategroup {Player} {Group}` | none | SuperAdmin KEY | Change the player his Group. |
+| `/upc addpermission {Player} {Permission} {Local/Global}` | none | SuperAdmin KEY | Add a Single Permission to a player. |
+| `/upc removepermission {Player} {Permission} {Local/Global}` | none | SuperAdmin KEY | Remove a Single Permission of a player. |
+| `/upc addsubgroup {Player} {Subgroup}` | none | SuperAdmin KEY | Set a Subgroup to a Player |
+| `/upc removesubgroup {Player} {Subgroup}` | none | SuperAdmin KEY | Remove a Subgroup of a Player |
+| `/upc listsuperadmins` | none | SuperAdmin KEY | Your only able to use this command in your console! |
+| `/upc removesuperadmin {Player}` | none | SuperAdmin KEY | Your only able to use this command in your console! |
+| `/upc removesuperadmins` | none | SuperAdmin KEY | Your only able to use this command in your console! |
+| `/upc key` | none | SuperAdmin KEY | Your only able to use this command in your console! |
 | `/commands` | none | ultrapermissions.commands.command | Shows you all the commands you can do ingame. |
-| `/import` | none | You need the SuperAdmin KEY to give yourself the acces to this command. |  |
-| `/upc updateprefix {Player} {Group}` | none | You need the SuperAdmin KEY to give yourself the acces to this command. |  |
-| `/changeprefix` | none | You need the SuperAdmin KEY to give yourself the acces to this command. | Change manuall the Prefix of a player |
-| `/upc resetprefix {Player}` | none | You need the SuperAdmin KEY to give yourself the acces to this command. | Reset the Custom Prefix of the Player |
+| `/import` | none | SuperAdmin KEY |  |
+| `/upc updateprefix {Player} {Group}` | none | SuperAdmin KEY |  |
+| `/changeprefix` | none | SuperAdmin KEY | Change manuall the Prefix of a player |
+| `/upc resetprefix {Player}` | none | SuperAdmin KEY | Reset the Custom Prefix of the Player |
