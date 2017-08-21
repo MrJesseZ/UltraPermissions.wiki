@@ -18,9 +18,13 @@
 ![](http://i.imgur.com/0il7w3G.png)
 
 2. You need to change the names in this Tables.
+
 _UltraPermissions_BungeePermissions._
+
 _UltraPermissions_Groups._
+
 _UltraPermissions_Permissions._
+
 _UltraPermissions_Users._
 
 * Click on one of the tables above.
