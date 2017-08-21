@@ -42,17 +42,21 @@
 * Delete the (purple/orange) message and place this message.
 For the Tables 
 
-_UltraPermissions_BungeePermissions._
+> _UltraPermissions_BungeePermissions._
 
-_UltraPermissions_Groups._
+> _UltraPermissions_Groups._
 
-_UltraPermissions_Permissions._
+> _UltraPermissions_Permissions._
 
 use this command:
 
 `UPDATE `UltraPermissions_Groups` SET `name`='NEWNAME' WHERE `name`='oldname';`
 
-For the Table _UltraPermissions_Users_ use:
+For the Table 
+
+> _UltraPermissions_Users_
+
+use:
 
 `UPDATE `UltraPermissions_Users` SET `groupName`='NEWNAME' WHERE `groupName`='oldname';`
 
