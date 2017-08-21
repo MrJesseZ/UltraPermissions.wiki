@@ -72,17 +72,19 @@ use **The Second Command** in the file ([Command](http://www.mediafire.com/file/
 
 12. When done Press Start and all Groupnames are changed at ones.
 
-13. Go to **your server**.
+13. Go into **your server(s)**.
 
-14. Go into the **UltraPermission Folder**.
+14. Go into the **UltraPermission Folder(s)**.
 
-15. Go into the **System Folder**.
+15. Go into the **System Folder(s)**.
 
-16. Go into you **_Permissions.yml_**
+16. Go into you **_Permissions.yml(s)_**.
 
-17. Change there also every `oldname` to there `NEWNAME`
+**NOTE:** You need to do this on all your server that are connected to MySQL
 
-18. Save the file
+17. Change there also every `oldname` to there `NEWNAME`.
+
+18. Save the file.
 
 19. When all names are changed and everything is done You can start all your server again.
 
