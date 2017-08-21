@@ -7,8 +7,8 @@
 
 ### 2 Commands to change all names.
 
-`UPDATE `UltraPermissions_Groups` SET `name`='NEWNAME' WHERE `name`='oldname';`
-`UPDATE `UltraPermissions_Users` SET `groupName`='NEWNAME' WHERE `groupName`='oldname';`
+> UPDATE `UltraPermissions_Groups` SET `name`='NEWNAME' WHERE `name`='oldname';
+> UPDATE `UltraPermissions_Users` SET `groupName`='NEWNAME' WHERE `groupName`='oldname';
 
 
 ## Steps to change the names.
@@ -50,7 +50,7 @@ For the Tables
 
 use this command:
 
-`UPDATE `UltraPermissions_Groups` SET `name`='NEWNAME' WHERE `name`='oldname';`
+> UPDATE `UltraPermissions_Groups` SET `name`='NEWNAME' WHERE `name`='oldname';
 
 For the Table 
 
@@ -58,7 +58,7 @@ For the Table
 
 use:
 
-`UPDATE `UltraPermissions_Users` SET `groupName`='NEWNAME' WHERE `groupName`='oldname';`
+> UPDATE `UltraPermissions_Users` SET `groupName`='NEWNAME' WHERE `groupName`='oldname';
 
 * Change **NEWNAME** to the new name you want to give your group and change **oldname** to the name is was before (the name right now)
 
