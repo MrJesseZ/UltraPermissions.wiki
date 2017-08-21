@@ -2,7 +2,13 @@
 
 # How to change the Name of a Group?
 
-**First of all you need to have UltraPermissions Connected to your MySQL to follow the next steps.**
+
+**You need to have UltraPermissions Connected to your MySQL to follow the next steps.**
+
+### 2 Commands to change all names.
+
+`UPDATE `UltraPermissions_Groups` SET `name`='NEWNAME' WHERE `name`='oldname';`
+`UPDATE `UltraPermissions_Users` SET `groupName`='NEWNAME' WHERE `groupName`='oldname';`
 
 
 
