@@ -27,7 +27,7 @@
 
 * Then you will see this:
 
-http://i.imgur.com/DORUAW2.png
+![](http://i.imgur.com/DORUAW2.png)
 
 * Delete the (purple/orange) message and place this message there: 
 `UPDATE `UltraPermissions_Groups` SET `name`='NEWNAME' WHERE `name`='oldname';`
