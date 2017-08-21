@@ -56,7 +56,7 @@ For the Table
 
 use **The Second Command** in the file ([Command](http://www.mediafire.com/file/493wq775eumy9pl/UltraPermissions_Changing_Names_Commands.yml))
 
-8. Change **NEWNAME** to the new name you want to give your group and change **oldname** to the name is was before (the name right now)
+8. Change `NEWNAME` to the new name you want to give your group and change `oldname` to the name is was before (the name right now)
 
 9. For example, I had the old group `Admin` and want to change it to `SuperAdmin`.
 
@@ -72,7 +72,19 @@ use **The Second Command** in the file ([Command](http://www.mediafire.com/file/
 
 12. When done Press Start and all Groupnames are changed at ones.
 
-13. When all names are changed and everything is done You can start all your server again.
+13. Go to **your server**.
+
+14. Go into the **UltraPermission Folder**.
+
+15. Go into the **System Folder**.
+
+16. Go into you **_Permissions.yml_**
+
+17. Change there also every `oldname` to there `NEWNAME`
+
+18. Save the file
+
+19. When all names are changed and everything is done You can start all your server again.
 
 **NOTE:** When you change a name you need to write the name exactly the same in all other table.
 
