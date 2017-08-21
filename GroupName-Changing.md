@@ -3,7 +3,7 @@
 # How to change the Name of a Group?
 
 
-**You need to have UltraPermissions Connected to your MySQL to follow the next steps.**
+**!! You need to have UltraPermissions Connected to your MySQL to follow the next steps !!**
 
 ### 2 Commands to change all names.
 
