@@ -6,8 +6,7 @@
 **!! You need to have UltraPermissions Connected to your MySQL to follow the next steps !!**
 
 ### 2 Commands to change all names.
-
-[http://www.mediafire.com/file/493wq775eumy9pl/UltraPermissions_Changing_Names_Commands.yml](Commands)
+[Command](http://www.mediafire.com/file/493wq775eumy9pl/UltraPermissions_Changing_Names_Commands.yml)
 
 ## Steps to change the names.
 
@@ -49,13 +48,13 @@ For the Tables
 
 > _UltraPermissions_Permissions._
 
-use this command **The First Command** in the file ([http://www.mediafire.com/file/493wq775eumy9pl/UltraPermissions_Changing_Names_Commands.yml](Commands))
+use this command **The First Command** in the file ([Command](http://www.mediafire.com/file/493wq775eumy9pl/UltraPermissions_Changing_Names_Commands.yml))
 
 For the Table 
 
 > _UltraPermissions_Users_
 
-use **The Second Command** in the file ([http://www.mediafire.com/file/493wq775eumy9pl/UltraPermissions_Changing_Names_Commands.yml](Commands))
+use **The Second Command** in the file ([Command](http://www.mediafire.com/file/493wq775eumy9pl/UltraPermissions_Changing_Names_Commands.yml))
 
 8. Change **NEWNAME** to the new name you want to give your group and change **oldname** to the name is was before (the name right now)
 
