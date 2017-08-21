@@ -17,8 +17,11 @@
 
 ![](http://i.imgur.com/0il7w3G.png)
 
-2. You need to change in all the Tables the names from the old to the new one.
-   Starting by UltraPermissions_BungeePermissions. 
+2. You need to change the names in this Tables.
+   UltraPermissions_BungeePermissions. 
+   UltraPermissions_Groups.
+   UltraPermissions_Permissions.
+   UltraPermissions_Users.
 
 * Click on UltraPermissions_BungeePermissions
 * Click near the top of the webpage on SQL: 
@@ -32,3 +35,17 @@
 * Delete the (purple/orange) message and place this message there: 
 `UPDATE `UltraPermissions_Groups` SET `name`='NEWNAME' WHERE `name`='oldname';`
 * Change **NEWNAME** to the new name you want to give your group and change **oldname** to the name is was before (the name right now)
+* For example, I had the old group `Admin` and want to change it to `SuperAdmin`.
+
+![](http://i.imgur.com/45un78w.png)
+
+* Press Start and the group name is changed.
+* Do you have Multiple groupname changes look down here to do it as fast as possible.
+
+![](http://i.imgur.com/06TqBQA.png)
+
+* When done Press Start and all Groupnames are changed at ones.
+
+
+
+
