@@ -11,4 +11,14 @@
 `UPDATE `UltraPermissions_Users` SET `groupName`='NEWNAME' WHERE `groupName`='oldname';`
 
 
+## Steps to change the names.
 
+1. Go to your MySQL and find the Tables of UltraPermission:
+
+![](http://i.imgur.com/0il7w3G.png)
+
+2. You need to change in all the Tables the names from the old to the new one.
+   Starting by UltraPermissions_BungeePermissions. 
+
+* Click on UltraPermissions_BungeePermissions
+* Click near the top of the webpage on SQL: ![](http://i.imgur.com/m1OdNoe.png)
