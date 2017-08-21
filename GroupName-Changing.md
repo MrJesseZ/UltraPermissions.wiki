@@ -80,7 +80,7 @@ use **The Second Command** in the file ([Command](http://www.mediafire.com/file/
 
 16. Go into you **_Permissions.yml(s)_**.
 
-**NOTE:** You need to do this on all your server that are connected to MySQL
+**NOTE:** You need to do this on all your server that are connected to MySQL.
 
 17. Change there also every `oldname` to there `NEWNAME`.
 
