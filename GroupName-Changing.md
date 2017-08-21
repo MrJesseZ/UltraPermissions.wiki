@@ -7,8 +7,7 @@
 
 ### 2 Commands to change all names.
 
-###### UPDATE `UltraPermissions_Groups` SET `name`='NEWNAME' WHERE `name`='oldname';
-###### UPDATE `UltraPermissions_Users` SET `groupName`='NEWNAME' WHERE `groupName`='oldname';
+[http://www.mediafire.com/file/493wq775eumy9pl/UltraPermissions_Changing_Names_Commands.yml](Commands)
 
 ## Steps to change the names.
 
@@ -50,17 +49,13 @@ For the Tables
 
 > _UltraPermissions_Permissions._
 
-use this command:
-
-###### UPDATE `UltraPermissions_Groups` SET `name`='NEWNAME' WHERE `name`='oldname';
+use this command **The First Command** in the file ([http://www.mediafire.com/file/493wq775eumy9pl/UltraPermissions_Changing_Names_Commands.yml](Commands))
 
 For the Table 
 
 > _UltraPermissions_Users_
 
-use:
-
-###### UPDATE `UltraPermissions_Users` SET `groupName`='NEWNAME' WHERE `groupName`='oldname';
+use **The Second Command** in the file ([http://www.mediafire.com/file/493wq775eumy9pl/UltraPermissions_Changing_Names_Commands.yml](Commands))
 
 8. Change **NEWNAME** to the new name you want to give your group and change **oldname** to the name is was before (the name right now)
 
