@@ -21,4 +21,10 @@
    Starting by UltraPermissions_BungeePermissions. 
 
 * Click on UltraPermissions_BungeePermissions
-* Click near the top of the webpage on SQL: ![](http://i.imgur.com/m1OdNoe.png)
+* Click near the top of the webpage on SQL: 
+![](http://i.imgur.com/m1OdNoe.png)
+* Then you will see this:
+http://i.imgur.com/DORUAW2.png
+* Delete the (purple/orange) message and place this message there: 
+`UPDATE `UltraPermissions_Groups` SET `name`='NEWNAME' WHERE `name`='oldname';`
+* Change **NEWNAME** to the new name you want to give your group and change **oldname** to the name is was before (the name right now)
