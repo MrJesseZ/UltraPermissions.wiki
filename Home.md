@@ -9,8 +9,8 @@
 | **Video's** | 
 | --- |
 | **Plugin Review by TechXcrafter** |
-| _[Click Here](https://www.youtube.com/watch?v=8DOW2g206eE)_ |
+| _[Englisch](https://www.youtube.com/watch?v=8DOW2g206eE)_ |
 | **Plugin Review by maxmar628** |
-| _[Click Here](https://www.youtube.com/watch?v=KnaHVe968ZM)_ | 
+| _[German](https://www.youtube.com/watch?v=KnaHVe968ZM)_ | 
 | **Plugin Review by MonsterZockerHD** |
-| _[Click Here](https://www.youtube.com/watch?v=OKpOODh3M0A)_ |
+| _[Spanish](https://www.youtube.com/watch?v=OKpOODh3M0A)_ |
