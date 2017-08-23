@@ -2,8 +2,18 @@
 
 ## Buggs we know off
 
+### Plugin Detecting
+
 > * If plugins aren't detecting the permissions you need to set the **injection mode** to _FALSE_
 > **From:**
 > ![](http://i.imgur.com/IMOCZd4.png) 
 > **To:**
 > ![](http://i.imgur.com/7OVcxgw.png)
+
+### SuperAdmin Key
+
+When you try to get the SuperAdmin Permission to use /uperms you need to know this bugg.
+
+When you talk in color like &1 &a &c &6 or any other color and you place the key in the chat you will see that the Key will shown up in the chat in that color and will not be detected by UltraPermission. This is because of the color code, UltraPermission is detecting that and it makes the key 2 or more letter or symbols longer then the key need to be.
+
+How to solf this, Disable any kind of chat color plugin for the moment to activate your SuperAdmin Permission.
