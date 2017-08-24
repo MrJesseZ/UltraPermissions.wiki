@@ -17,3 +17,7 @@ When you try to get the SuperAdmin Permission to use /uperms you need to know th
 When you talk in color like &1 &a &c &6 or any other color and you place the key in the chat you will see that the Key will shown up in the chat in that color and will not be detected by UltraPermission. This is because of the color code, UltraPermission is detecting that and it makes the key 2 or more letter or symbols longer then the key need to be.
 
 How to solf this, Disable any kind of chat color plugin for the moment to activate your SuperAdmin Permission.
+
+### ScoreBoard
+
+If your using a Scoreboard plugin like [FeatherBoard](https://www.spigotmc.org/resources/featherboard.2691/), [CTSNC](https://www.spigotmc.org/resources/ctsnc-%E2%98%85-animated-scoreboard-and-tablist-nametag-chat-%E2%98%85-protocol-hack-1-8-1-11.10714/), [Scoreboard](https://www.spigotmc.org/resources/scoreboard.14754/) or something else
