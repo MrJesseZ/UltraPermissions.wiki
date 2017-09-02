@@ -28,3 +28,8 @@
 
 ![](https://i.imgur.com/OtE3wB8.png)
 ![](https://i.imgur.com/kHNua6F.png)
+
+
+# Important!!
+
+**When added a Bungeecord Permission the Player(s) of that Group NEED to reconnect!!**
