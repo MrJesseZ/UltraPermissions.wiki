@@ -18,4 +18,6 @@ To get Support for UltraPermission you need to verify your server to our [Discor
 
 4. Send the Key in the [DiscordChat](https://discord.gg/YKYBwFq) _`#verification`_
 
-5. Once you placed the key in the Chat you will get **access** to the **support channels** of the plugins of **TechXcrafter**
+5. Once you placed the key in the Chat you will get **access** to the **support channel** of UltraPermission
+
+![](https://i.imgur.com/AtHOgsX.png)
