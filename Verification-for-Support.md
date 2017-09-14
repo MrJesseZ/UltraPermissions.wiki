@@ -21,3 +21,5 @@ To get Support for UltraPermission you need to verify your server to our [Discor
 5. Once you placed the key in the Chat you will get **access** to the **support channel** of UltraPermission
 
 ![](https://i.imgur.com/AtHOgsX.png)
+
+6. When this is done the **Supporters** and **TechXcrafter** can help you with ploblems/bugs/errors and other stuff that has to do with UltraPermission
