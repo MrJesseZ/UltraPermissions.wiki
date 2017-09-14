@@ -9,3 +9,9 @@ To get Support for UltraPermission you need to verify your server to our [Discor
 
 1. Go to your Console.
 2. Typ in your Console Command Line: `supportkey`
+![](https://i.imgur.com/RPFOjJ0.png)
+
+3. You will get a Key from your Console:
+![](https://i.imgur.com/M0y15EJ.png)
+
+4. Send the Key in the [DiscordChat](https://discord.gg/YKYBwFq) _`#verification`_
