@@ -1,5 +1,4 @@
-![](https://proxy.spigotmc.org/83a5b75861c437d7b7e56d95e5cc7aa71a34cfad?url=http%3A%2F%2Ftechmods.de%2Fultrapermissions%2Fdefault%2Fheader.png)
-
+![](https://i.imgur.com/WfkVGTI.png)
 # SuperAdmin KEY
 
 UltraPermission as a **Security system** that only when you give yourself the SuperAdmin KEY your able to open the GUI and use the Commands. See more at **[SuperAdmin KEY](https://github.com/MrJesseZ/UltraPermissions/wiki/SuperAdmin-KEY)**.
